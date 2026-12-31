@@ -1,0 +1,34 @@
+# Full pin set of the clean-venv install the Batch 1 test run used (pip freeze, Python 3.12.3, Linux x86_64). Constrains versions only: it installs nothing by itself.
+# Platform-specific extras (e.g. colorama on Windows, uvloop/httptools/watchfiles only where uvicorn[standard] installs them) are listed only if they were installed here; on another platform pip may add or skip some, still within these pins.
+annotated-doc==0.0.5
+annotated-types==0.8.0
+anyio==4.15.1
+certifi==2026.10.23
+colorama==0.4.6; sys_platform == "win32"
+click==8.5.0
+fastapi==0.162.0
+h11==0.16.0
+httpcore==1.0.9
+httptools==0.9.0
+httpx==0.28.1
+idna==3.20
+iniconfig==2.3.1
+numpy==2.4.4
+opentelemetry-api==1.45.2
+packaging==26.3
+pluggy==1.7.0
+pydantic==2.14.2
+pydantic_core==2.50.2
+Pygments==2.21.0
+pytest==9.2.0
+python-dotenv==1.2.2
+PyYAML==6.0.3
+shapely==2.2.0
+starlette==1.10.0
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+uvicorn==0.54.0
+uvloop==0.23.0
+watchfiles==1.3.0
+websockets==17.3
+# P3.2a.2: colorama (a Windows-only dependency of click / pytest) is pinned with a platform marker, so a Windows install is reproducible too; it is skipped on other platforms. uvloop has no Windows wheel and is not required there (its marker in uvicorn[standard] excludes win32).

@@ -1,0 +1,281 @@
+{
+ "admin0": {
+  "NE5.1.1_10m": {
+   "features": 258,
+   "invalid_features": [
+    "EGY"
+   ],
+   "crs_member": "urn:ogc:def:crs:OGC:1.3:CRS84",
+   "vertices_total": 548471,
+   "IDN_area_km2": 1888145,
+   "IDN_parts": 264,
+   "IDN_parts_lt10km2": 12,
+   "IDN_parts_lt100km2": 119,
+   "IDN_parts_lt1km2": 5,
+   "IDN_vertices": 19564,
+   "neighbours_vs_IDN": {
+    "PNG": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 467150
+    },
+    "TLS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 15145
+    },
+    "MYS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 329335
+    },
+    "BRN": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 36523.7,
+     "country_area_km2": 5742
+    },
+    "AUS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 131968.6,
+     "country_area_km2": 7705920
+    },
+    "PHL": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 91391.5,
+     "country_area_km2": 294430
+    },
+    "SGP": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 16815.8,
+     "country_area_km2": 513
+    }
+   }
+  },
+  "NE5.0.0_10m": {
+   "features": 258,
+   "invalid_features": [
+    "EGY"
+   ],
+   "crs_member": "urn:ogc:def:crs:OGC:1.3:CRS84",
+   "vertices_total": 548467,
+   "IDN_area_km2": 1888145,
+   "IDN_parts": 264,
+   "IDN_parts_lt10km2": 12,
+   "IDN_parts_lt100km2": 119,
+   "IDN_parts_lt1km2": 5,
+   "IDN_vertices": 19564,
+   "neighbours_vs_IDN": {
+    "PNG": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 467150
+    },
+    "TLS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 15145
+    },
+    "MYS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 329335
+    },
+    "BRN": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 36523.7,
+     "country_area_km2": 5742
+    },
+    "AUS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 131968.6,
+     "country_area_km2": 7705920
+    },
+    "PHL": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 91391.5,
+     "country_area_km2": 294430
+    },
+    "SGP": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 16815.8,
+     "country_area_km2": 513
+    }
+   }
+  },
+  "NE5.1.1_50m": {
+   "features": 242,
+   "invalid_features": [],
+   "crs_member": "urn:ogc:def:crs:OGC:1.3:CRS84",
+   "vertices_total": 99613,
+   "IDN_area_km2": 1872159,
+   "IDN_parts": 133,
+   "IDN_parts_lt10km2": 0,
+   "IDN_parts_lt100km2": 19,
+   "IDN_parts_lt1km2": 0,
+   "IDN_vertices": 3717,
+   "neighbours_vs_IDN": {
+    "PNG": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 464292
+    },
+    "TLS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 15021
+    },
+    "MYS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 327644
+    },
+    "BRN": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 44383.3,
+     "country_area_km2": 5672
+    },
+    "AUS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 166817.6,
+     "country_area_km2": 7705986
+    },
+    "PHL": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 190876.2,
+     "country_area_km2": 290305
+    },
+    "SGP": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 17841.8,
+     "country_area_km2": 485
+    }
+   }
+  },
+  "NE5.1.1_10m_IDN_POV": {
+   "features": 246,
+   "invalid_features": [
+    "EGY"
+   ],
+   "crs_member": "urn:ogc:def:crs:OGC:1.3:CRS84",
+   "vertices_total": 546784,
+   "IDN_area_km2": 1888145,
+   "IDN_parts": 264,
+   "IDN_parts_lt10km2": 12,
+   "IDN_parts_lt100km2": 119,
+   "IDN_parts_lt1km2": 5,
+   "IDN_vertices": 19564,
+   "neighbours_vs_IDN": {
+    "PNG": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 467150
+    },
+    "TLS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 15145
+    },
+    "MYS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 0.0,
+     "country_area_km2": 329335
+    },
+    "BRN": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 36523.7,
+     "country_area_km2": 5742
+    },
+    "AUS": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 131968.6,
+     "country_area_km2": 7705920
+    },
+    "PHL": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 91391.5,
+     "country_area_km2": 294430
+    },
+    "SGP": {
+     "overlap_area_km2": 0.0,
+     "min_distance_m": 16815.8,
+     "country_area_km2": 513
+    }
+   }
+  }
+ },
+ "IDN_difference_km2": {
+  "NE10(5.1.1) minus NE50": 40977,
+  "NE50 minus NE10": 24991,
+  "NE10 5.1.1 vs 5.0.0 symmetric": 0.0,
+  "NE10 default vs IDN-POV symmetric": 0.0
+ },
+ "land_vs_admin0_in_bbox_94_142E_-12_8N": {
+  "land_area_km2": 2438020,
+  "land_not_in_any_admin0_km2": 3833,
+  "admin0_not_in_land_km2": 0
+ },
+ "NE_admin1_IDN": {
+  "features": 33,
+  "invalid": [],
+  "vertices": 23904,
+  "name_status": {
+   "EXACT_OFFICIAL": 30,
+   "ALIAS": 3
+  },
+  "distinct_resolved_codes": 33,
+  "unresolved": [],
+  "overlaps_gt_0.01km2": [],
+  "n_overlaps": 0,
+  "union_area_km2": 1888145,
+  "IDN_land_not_covered_pct": 0.0,
+  "area_outside_IDN_land_pct": 0.0
+ },
+ "legacy_38": {
+  "features": 38,
+  "invalid": [
+   "Papua Barat",
+   "Maluku"
+  ],
+  "vertices": 2673,
+  "name_status": {
+   "EXACT_OFFICIAL": 37,
+   "ALIAS": 1
+  },
+  "distinct_resolved_codes": 38,
+  "unresolved": [],
+  "overlaps_gt_0.01km2": [],
+  "n_overlaps": 0,
+  "union_area_km2": 1874402,
+  "IDN_land_not_covered_pct": 2.772,
+  "area_outside_IDN_land_pct": 2.059,
+  "KODE_PROV_vs_mapping_mismatch": [
+   {
+    "name": "Papua Tengah",
+    "file": "91",
+    "mapping": "94"
+   },
+   {
+    "name": "Papua Selatan",
+    "file": "91",
+    "mapping": "93"
+   },
+   {
+    "name": "Papua Barat Daya",
+    "file": "92",
+    "mapping": "96"
+   },
+   {
+    "name": "Papua Pegunungan",
+    "file": "91",
+    "mapping": "95"
+   }
+  ]
+ },
+ "populated_places_v5.1.2": {
+  "PNG": 23,
+  "MYS": 32,
+  "IDN": 105,
+  "TLS": 1,
+  "BRN": 1
+ }
+}

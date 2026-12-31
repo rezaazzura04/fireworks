@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-labelledby="t"><title id="t">FireWorks - Indonesia Fire Intelligence</title>
+  <g transform="translate(0 0)">
+    <circle cx="32" cy="32" r="22" fill="none" stroke="#9aa9ba" stroke-width="3"/>
+    <path d="M32 3v9M32 52v9M3 32h9M52 32h9" stroke="#9aa9ba" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 15.5C32 15.5 43 24.5 43 34.5C43 41 38.2 46 32 46C25.8 46 21 41 21 34.5C21 29.5 24 26 26.5 23.5C27 27 28.8 28.8 30.6 28.8C30.4 24.2 30.9 19.5 32 15.5Z" fill="#ff8a24"/>
+  </g>
+  <text x="76" y="35" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="-0.4" fill="#e8eef5">FireWorks</text>
+  <text x="77" y="52" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.9" fill="#9aa9ba">INDONESIA FIRE INTELLIGENCE</text>
+</svg>

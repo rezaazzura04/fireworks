@@ -1,0 +1,72 @@
+# ---- secrets: never commit, never package ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.ppk
+.netrc
+.pypirc
+.git-credentials
+.htpasswd
+service-account*
+serviceaccount*
+id_rsa*
+id_ed25519*
+secrets*
+credentials*
+# ---- databases and backups, anywhere in the tree (the V3 rule covered backend/data only, so a backup at the project root slipped into a ZIP) ----
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.bak
+*.dump
+*.sql.gz
+*.sql.zip
+*backup*
+backend/data/backups/
+# runtime data folder: nothing but its README / .gitkeep is tracked (an export or dump dropped here must not be committed)
+backend/data/*
+!backend/data/.gitkeep
+!backend/data/README.md
+!backend/data/boundaries/
+backend/data/boundaries/*
+!backend/data/boundaries/README.md
+# release archives built or received at the project root (the builder writes to release/; a hand-made ZIP is what leaked a key once)
+/FireWorks-*.zip
+/*.zip
+# ---- logs ----
+*.log
+# ---- python ----
+.venv/
+backend/.venv312/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# temporary / scratch output
+tmp/
+temp/
+.tmp/
+scratch/
+# ---- node ----
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+# stray npm lock file created when npm is run from the project root (the real one is frontend/package-lock.json)
+/package-lock.json
+# ---- release output (see backend/scripts/make_release.py) ----
+release/
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+# boundary data is fetched by the user (see backend/data/boundaries/README.md), never committed
+backend/data/boundaries/*.geojson
+backend/data/boundaries/*.json

@@ -1,0 +1,18 @@
+/* Centralized design tokens. 8px spacing grid. Fire-intensity palette is identical in both themes. */
+:root {
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --radius: 6px;
+  --fire-1: #ffc247; --fire-2: #ff9a2e; --fire-3: #f5701a; --fire-4: #e8431a; /* FRP low -> high */
+  --font: "Inter Variable", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+:root[data-theme="dark"] {
+  --bg: #0b1118; --sidebar: #0d141d; --panel: #101923; --border: #24313e;
+  --text: #e8eef5; --text-2: #9aa9ba; --accent: #ff8a24; --accent-text: #ff8a24; --accent-2: #ffc247;
+  --accent-bg: rgba(255, 138, 36, 0.12); --hover: #16212d;
+  --ok: #3ccf7f; --warn: #5ab4ff; --error: #ff5c7a; /* warn/error hues kept away from fire orange/yellow */
+}
+:root[data-theme="light"] {
+  --bg: #f3f6f8; --sidebar: #ffffff; --panel: #ffffff; --border: #dce3e9;
+  --text: #17212b; --text-2: #596979; --accent: #d96a16; --accent-text: #b4540c; --accent-2: #e8a62b;
+  --accent-bg: rgba(217, 106, 22, 0.1); --hover: #eef2f5;
+  --ok: #146c3d; --warn: #1f6fb5; --error: #c42b4b;
+}
